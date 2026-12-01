@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Engine Observability</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Agent Engine <span>Observability</span><em class="ro" title="This UI only reads. It never changes jobs, files or the database.">read-only</em></div>
+  <div class="picker">
+    <label for="jobsel">Job</label>
+    <select id="jobsel"></select>
+    <label class="auto"><input type="checkbox" id="auto"> live</label><span class="muted small" id="livetxt"></span><span class="muted small" id="lastupd"></span>
+    <button id="refresh" title="Reload now">Reload</button>
+  </div>
+</header>
+<nav id="tabs"></nav>
+<div id="banner"></div>
+<main id="view"><p class="muted">Loading…</p></main>
+<script src="app.js"></script>
+</body>
+</html>
