@@ -1,3 +1,4 @@
+> **What it is and how it works: [docs/ABOUT.md](docs/ABOUT.md).**
 > **New here? Read [SETUP.md](SETUP.md) first**: install steps, the `.env` settings, Windows fixes and known engine problems.
 > This repo goes inside a copy of the engine, in a folder named `observability`.
 
